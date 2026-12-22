@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "W",
+  "S",
+  "R"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:wither_skeleton_skull"
+  },
+  "S": {
+   "item": "minecraft:netherite_sword"
+  },
+  "R": {
+   "item": "minecraft:redstone_block"
+  }
+ },
+ "result": {
+  "id": "deuses:espada_hades",
+  "count": 1
+ }
+}

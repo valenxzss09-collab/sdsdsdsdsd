@@ -1,0 +1,6 @@
+Mod "Deuses" - Espada de Hades (NeoForge 1.21.1)
+1) Suba TODOS os arquivos desta pasta para um repositorio novo no GitHub (inclusive a pasta .github).
+2) Abra a aba Actions do repositorio e espere o "Build" ficar verde.
+3) Clique no build, role ate "Artifacts" e baixe "mod-espada-de-hades".
+4) Dentro do zip baixado esta o .jar. Coloque na pasta mods.
+Item: /give @s deuses:espada_hades
